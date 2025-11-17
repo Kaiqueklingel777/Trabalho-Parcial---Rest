@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nome": "Anatomia",
+    "carga_horaria": 60,
+    "createdAt": "2025-11-17T20:42:10.228831Z",
+    "updatedAt": "2025-11-17T20:42:10.228831Z"
+  },
+  {
+    "id": 2,
+    "nome": "Nutrição Esportiva",
+    "carga_horaria": 45,
+    "createdAt": "2025-11-17T20:42:10.228831Z",
+    "updatedAt": "2025-11-17T20:42:10.228831Z"
+  }
+]

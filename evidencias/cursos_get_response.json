@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nome": "Nutrição",
+    "duracao_meses": 24,
+    "createdAt": "2025-11-17T20:42:10.228831Z",
+    "updatedAt": "2025-11-17T20:42:10.228831Z"
+  },
+  {
+    "id": 2,
+    "nome": "Educação Física",
+    "duracao_meses": 18,
+    "createdAt": "2025-11-17T20:42:10.228831Z",
+    "updatedAt": "2025-11-17T20:42:10.228831Z"
+  }
+]

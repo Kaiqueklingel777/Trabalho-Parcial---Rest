@@ -1,0 +1,234 @@
+{
+  "info": {
+    "name": "Innovative API Tests - Trabalho 6 (completo)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Collection with GET and POST requests for all entities"
+  },
+  "item": [
+    {
+      "name": "POST /alunos",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Lucas Pereira\",\n  \"matricula\": \"2025A010\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/alunos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "alunos"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /alunos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/alunos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "alunos"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /cursos",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Fisioterapia\",\n  \"duracao_meses\": 36\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/cursos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "cursos"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /cursos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/cursos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "cursos"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /disciplinas",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Fisiologia\",\n  \"carga_horaria\": 60\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/disciplinas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "disciplinas"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /disciplinas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/disciplinas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "disciplinas"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /profissionais",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Gabriela Souza\",\n  \"email\": \"gabriela.souza@example.com\",\n  \"tipo\": \"Personal Trainer\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/profissionais",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "profissionais"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /profissionais",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/profissionais",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "profissionais"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /usuarios",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Pedro Gomes\",\n  \"email\": \"pedro.gomes@example.com\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/usuarios",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "usuarios"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /usuarios",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/usuarios",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "usuarios"
+          ]
+        }
+      }
+    }
+  ]
+}

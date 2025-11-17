@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "nome": "Ana Pereira",
+    "email": "ana.pereira@example.com",
+    "tipo": "Nutricionista",
+    "createdAt": "2025-11-17T20:42:10.228831Z",
+    "updatedAt": "2025-11-17T20:42:10.228831Z"
+  },
+  {
+    "id": 2,
+    "nome": "Rafael Alves",
+    "email": "rafael.alves@example.com",
+    "tipo": "Personal Trainer",
+    "createdAt": "2025-11-17T20:42:10.228831Z",
+    "updatedAt": "2025-11-17T20:42:10.228831Z"
+  }
+]

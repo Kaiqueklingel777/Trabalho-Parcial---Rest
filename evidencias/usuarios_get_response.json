@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nome": "João Silva",
+    "email": "joao.silva@example.com",
+    "createdAt": "2025-11-17T20:42:10.228831Z",
+    "updatedAt": "2025-11-17T20:42:10.228831Z"
+  },
+  {
+    "id": 2,
+    "nome": "Mariana Lima",
+    "email": "mariana.lima@example.com",
+    "createdAt": "2025-11-17T20:42:10.228831Z",
+    "updatedAt": "2025-11-17T20:42:10.228831Z"
+  }
+]

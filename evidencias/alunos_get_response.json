@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nome": "Carlos Mendes",
+    "matricula": "2023A001",
+    "createdAt": "2025-11-17T20:42:10.228831Z",
+    "updatedAt": "2025-11-17T20:42:10.228831Z"
+  },
+  {
+    "id": 2,
+    "nome": "Beatriz Costa",
+    "matricula": "2023A002",
+    "createdAt": "2025-11-17T20:42:10.228831Z",
+    "updatedAt": "2025-11-17T20:42:10.228831Z"
+  }
+]
